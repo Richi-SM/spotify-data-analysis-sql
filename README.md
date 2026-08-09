@@ -4,10 +4,13 @@
 This project analyzes a comprehensive Spotify dataset to uncover trends in track performance, audio features, and audience engagement. It leverages advanced SQL querying techniques to process and extract insights from complex music data.
 
 ## Key SQL Techniques Applied
-* **Window Functions:** `DENSE_RANK()`, `NTILE()`, `ROW_NUMBER()`, and `LEAD()` for sequential and percentile analysis.
+* **Window Functions:** `DENSE_RANK()`, `NTILE()`, `ROW_NUMBER()`, etc. for sequential and percentile analysis.
 * **Common Table Expressions (CTEs):** Used for breaking down complex logic and multi-step metric calculations.
 * **Conditional Aggregation:** Dynamic pivoting of categorical data using `CASE WHEN` statements.
 * **Query Optimization:** Implemented database indexing to reduce query execution time.
+
+## Query Optimization
+Performance tuning was conducted using `EXPLAIN ANALYZE`. By creating an index on the `artist` column, the execution time for filtering and sorting tracks by specific artists was reduced significantly (from **5.386 ms** to **0.072 ms**).
 
 ## Questions Addressed
 This repository contains a `.sql` script answering 19 analytical questions, highlighting advanced queries such as:
